@@ -1,0 +1,24 @@
+/* App-specific styles */
+
+.App {
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Smooth scroll offset for fixed navbar */
+section {
+  scroll-margin-top: 80px;
+}
+
+/* Background patterns */
+.pattern-dots {
+  background-image: radial-gradient(circle, rgba(230, 13, 18, 0.05) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.pattern-grid {
+  background-image:
+    linear-gradient(rgba(230, 13, 18, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(230, 13, 18, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
